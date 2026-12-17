@@ -1,4 +1,4 @@
-# rgaa-mcp
+# RGAA MCP
 
 [![Dernière version publiée](https://img.shields.io/github/v/release/becaye/rgaa-mcp?label=version)](https://github.com/becaye/rgaa-mcp/releases/latest)
 
