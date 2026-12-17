@@ -59,3 +59,14 @@ src/server.js   déclaration des outils MCP
 test/smoke.js   test de fumée de bout en bout
 data/           référentiel officiel
 ```
+
+## Versions
+
+Le projet suit le [versionnage sémantique](https://semver.org/lang/fr/). L'historique est dans [CHANGELOG.md](CHANGELOG.md), et chaque version a son tag et sa [release GitHub](https://github.com/becaye/rgaa-mcp/releases).
+
+Pour publier une nouvelle version :
+
+1. Déplacer les entrées de « Non publié » dans `CHANGELOG.md` sous une nouvelle section datée, et mettre à jour les liens en bas du fichier.
+2. Lancer `npm version patch` (correctif), `minor` (nouvelle fonctionnalité) ou `major` (changement incompatible) : cela met à jour `package.json`, crée le commit et le tag `vX.Y.Z`. Le serveur lit sa version dans `package.json`.
+3. Pousser : `git push --follow-tags`.
+4. Créer la release : `gh release create vX.Y.Z --title vX.Y.Z --notes "…"`, en reprenant la section du CHANGELOG.

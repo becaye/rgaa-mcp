@@ -2,13 +2,16 @@
 import { McpServer } from '@modelcontextprotocol/server';
 import { serveStdio } from '@modelcontextprotocol/server/stdio';
 import * as z from 'zod/v4';
+import { readFileSync } from 'node:fs';
 import { getCritere, searchCriteres, getGlossaire, critereParWcag } from './rgaa.js';
+
+const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
 const json = (data) => ({ content: [{ type: 'text', text: JSON.stringify(data, null, 2) }] });
 const erreur = (msg) => ({ content: [{ type: 'text', text: msg }], isError: true });
 
 serveStdio(() => {
-  const server = new McpServer({ name: 'rgaa', version: '0.1.0' });
+  const server = new McpServer({ name: 'rgaa', version });
 
   server.registerTool('get_critere', {
     title: 'Critère RGAA',
