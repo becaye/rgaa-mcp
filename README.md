@@ -47,6 +47,21 @@ Ajoute cette entrée dans `~/Library/Application Support/Claude/claude_desktop_c
 
 Si Claude Desktop ne trouve pas `node` (installation via nvm), mets le chemin complet que donne `which node`.
 
+### Autre client MCP
+Le serveur utilise le transport stdio : le client le lance lui-même avec `node`. La plupart des clients acceptent une configuration de ce type (le nom du fichier et l'emplacement varient selon le client) :
+```json
+{
+  "mcpServers": {
+    "rgaa": {
+      "command": "node",
+      "args": ["/CHEMIN/ABSOLU/rgaa-mcp/src/server.js"]
+    }
+  }
+}
+```
+
+Pour les clients qui demandent une ligne de commande plutôt qu'un fichier, indique `node /CHEMIN/ABSOLU/rgaa-mcp/src/server.js`. Comme pour Claude Desktop, utilise le chemin complet de `node` si le client ne le trouve pas.
+
 ## Données
 
 Les fichiers `data/criteres.json` et `data/glossaire.json` proviennent du dépôt officiel [DISIC/RGAA](https://github.com/DISIC/RGAA) (`v4.1/JSON`, dernier commit 404bbad du 6 février 2023, erratas 4.1.2 intégrés), sous [Licence Ouverte 2.0](https://github.com/DISIC/RGAA/blob/master/LICENSE.md).
