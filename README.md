@@ -1,5 +1,7 @@
 # rgaa-mcp
 
+[![Dernière version publiée](https://img.shields.io/github/v/release/becaye/rgaa-mcp?label=version)](https://github.com/becaye/rgaa-mcp/releases/latest)
+
 Serveur MCP du référentiel **RGAA 4.1.2** : il sert les critères, les tests, les cas particuliers, les notes techniques, le glossaire et les correspondances WCAG / EN 301 549 aux assistants compatibles MCP.
 
 **v0.1 : référentiel seul, en lecture, via le transport stdio.** L'inspection de pages (Playwright + axe) arrivera dans une étape suivante.
