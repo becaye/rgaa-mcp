@@ -16,4 +16,4 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
-      - run: npm run test:recherche
+      - run: npm run test:recherche -- --min 95
