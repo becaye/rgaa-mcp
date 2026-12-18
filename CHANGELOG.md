@@ -6,6 +6,15 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 
 ## [Non publié]
 
+### Ajouté
+
+- Banc d'essai : requêtes « captcha » (1.4, 1.5) et « aria-hidden » (10.8, 1.2).
+
+### Modifié
+
+- `search_criteres` compare les mots par leur racine (« titres » trouve « titre », « décorative » trouve « décoration ») et ignore les mots vides (« des », « les », « pour »…). « hiérarchie des titres » et « image décorative » placent désormais 9.1 et 1.2 en tête ; réussite du banc d'essai : 97 % → 100 %.
+- `search_criteres` indexe aussi les cas particuliers et les notes techniques, avec un poids moitié moindre et seulement pour les mots absents des tests du critère : « décoration », « captcha » ou « aria-hidden » trouvent des critères qui n'en parlent que là, sans faire reculer ceux dont les tests correspondent.
+
 ## [0.2.0] - 2026-12-18
 
 ### Ajouté

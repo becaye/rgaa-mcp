@@ -33,5 +33,7 @@
   { "requete": "autocomplete", "attendus": ["11.13"], "type": "jargon" },
   { "requete": "aria-live", "attendus": ["7.5"], "type": "jargon" },
   { "requete": "lecteur d'écran", "attendus": ["7.1"], "type": "jargon" },
-  { "requete": "texte caché", "attendus": ["10.8"], "type": "jargon" }
+  { "requete": "texte caché", "attendus": ["10.8"], "type": "jargon" },
+  { "requete": "captcha", "attendus": ["1.4", "1.5"], "type": "jargon" },
+  { "requete": "aria-hidden", "attendus": ["10.8", "1.2"], "type": "jargon" }
 ]
