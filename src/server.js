@@ -1,4 +1,4 @@
-// Serveur MCP RGAA — v0.1 : référentiel seul (lecture), transport stdio
+// Serveur MCP RGAA : référentiel seul (lecture), transport stdio. Version : voir package.json
 import { McpServer } from '@modelcontextprotocol/server';
 import { serveStdio } from '@modelcontextprotocol/server/stdio';
 import * as z from 'zod/v4';
@@ -27,8 +27,11 @@ serveStdio(() => {
   server.registerTool('search_criteres', {
     title: 'Rechercher des critères RGAA',
     description:
-      "Recherche par mots-clés (français) dans les intitulés et tests du RGAA 4.1.2. Renvoie les critères candidats " +
-      "(id, thématique, titre). À utiliser pour rattacher un constat au bon critère, puis vérifier avec get_critere.",
+      "Recherche par mots-clés dans le RGAA 4.1.2 (intitulés, tests, cas particuliers, notes techniques). " +
+      "Accepte le vocabulaire RGAA comme le jargon d'audit ou de dev, en français ou en anglais (ex. h1, placeholder, " +
+      "aria-hidden, skip link, tabindex, lecteur d'écran) : envoie les mots du constat tels quels, sans les traduire. " +
+      "Renvoie les critères candidats (id, thématique, titre), du plus au moins pertinent. À utiliser pour rattacher " +
+      "un constat au bon critère, puis vérifier avec get_critere avant de le citer.",
     inputSchema: {
       texte: z.string().describe('Mots-clés, ex. "contraste texte" ou "intitulé de lien"'),
       max: z.number().int().min(1).max(20).optional().describe('Nombre max de résultats (défaut 8)'),
