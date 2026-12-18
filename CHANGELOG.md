@@ -6,6 +6,15 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 
 ## [Non publié]
 
+### Ajouté
+
+- Intégration continue GitHub Actions (`.github/workflows/ci.yml`) : `npm test` et `npm run test:recherche` sur chaque push vers `main` et chaque pull request, avec la version de Node de `.nvmrc`.
+
+### Modifié
+
+- Description de `search_criteres` : mentionne les cas particuliers et notes techniques indexés, et le jargon accepté (h1, aria-hidden, skip link…), pour que l'assistant envoie les mots du constat sans les traduire.
+- Commentaire d'en-tête de `server.js` : ne fige plus de numéro de version.
+
 ## [0.3.0] - 2026-12-18
 
 ### Ajouté
