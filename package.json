@@ -1,6 +1,6 @@
 {
   "name": "rgaa-mcp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Serveur MCP du référentiel RGAA 4.1.2",
   "main": "src/server.js",
   "scripts": {
