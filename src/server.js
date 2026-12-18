@@ -48,7 +48,12 @@ serveStdio(() => {
     title: 'Critères RGAA liés à un critère WCAG',
     description: 'Renvoie les critères RGAA qui référencent un critère de succès WCAG (ex. "1.4.3").',
     inputSchema: { sc: z.string().describe('Critère de succès WCAG, ex. "1.4.3"') },
-  }, async ({ sc }) => json(critereParWcag(sc)));
+  }, async ({ sc }) => {
+    const ids = critereParWcag(sc.trim());
+    return ids.length
+      ? json(ids)
+      : erreur(`Aucun critère RGAA ne référence le critère de succès WCAG "${sc}". Vérifie le numéro (ex. "1.4.3").`);
+  });
 
   return server;
 });

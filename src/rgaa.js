@@ -14,6 +14,8 @@ const clean = (v) =>
 
 // Pour la recherche : minuscules, sans accents
 const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+// "Lecteur d'écran" -> "lecteur d ecran" : mots normalisés séparés par une espace
+const tokens = (s) => norm(s).split(/\W+/).filter(Boolean).join(' ');
 const flat = (v) => (Array.isArray(v) ? v.map(flat).join(' ') : typeof v === 'object' && v ? Object.values(v).map(flat).join(' ') : String(v ?? ''));
 
 // "9.1.1.1 / 1.1.1 Non-text Content (A)" -> { sc: "1.1.1", libelle: "...", niveau: "A" }
@@ -36,11 +38,18 @@ export const criteres = rawCriteres.topics.flatMap((t) =>
       techniques: refs.techniques ?? [],
     };
     critere._index = norm(`${critere.titre} ${flat(critere.tests)} ${critere.thematique}`);
+    critere._titre = norm(critere.titre);
     return critere;
   })
 );
 
-const sansIndex = ({ _index, ...c }) => c;
+const sansIndex = ({ _index, _titre, ...c }) => c;
+
+// Lexique : jargon d'audit ou de dev -> vocabulaire du RGAA (data/synonymes.json)
+const lexique = load('synonymes.json').map(({ termes, rgaa }) => ({ termes: termes.map((t) => ` ${tokens(t)} `), rgaa }));
+
+// Nombre d'occurrences de `mot` dans `texte`
+const occurrences = (texte, mot) => texte.split(mot).length - 1;
 
 export function getCritere(id) {
   const c = criteres.find((x) => x.id === id.trim());
@@ -48,9 +57,14 @@ export function getCritere(id) {
 }
 
 export function searchCriteres(texte, max = 8) {
-  const mots = norm(texte).split(/\W+/).filter((m) => m.length > 2);
+  // Ajoute à la requête le vocabulaire RGAA des termes du lexique qu'elle contient (mots entiers)
+  const requete = ` ${tokens(texte)} `;
+  const ajouts = lexique.filter((e) => e.termes.some((t) => requete.includes(t))).map((e) => e.rgaa);
+  const mots = norm([texte, ...ajouts].join(' ')).split(/\W+/).filter((m) => m.length > 2);
+  // Score par mot : occurrences dans le critère (plafonnées à 3, pour ne pas favoriser
+  // les critères longs) + 2 si le mot figure dans l'intitulé
   return criteres
-    .map((c) => ({ c, score: mots.reduce((s, m) => s + (c._index.includes(m) ? 1 : 0) + (norm(c.titre).includes(m) ? 2 : 0), 0) }))
+    .map((c) => ({ c, score: mots.reduce((s, m) => s + Math.min(occurrences(c._index, m), 3) + (c._titre.includes(m) ? 2 : 0), 0) }))
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score)
     .slice(0, max)

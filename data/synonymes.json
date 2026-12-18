@@ -1,0 +1,20 @@
+[
+  { "termes": ["h1", "h2", "h3", "h4", "h5", "h6", "hn", "heading", "headings"], "rgaa": "titre hiérarchie" },
+  { "termes": ["placeholder"], "rgaa": "étiquette champ formulaire" },
+  { "termes": ["label"], "rgaa": "étiquette" },
+  { "termes": ["required", "aria-required"], "rgaa": "champ obligatoire" },
+  { "termes": ["skip link", "skiplink", "lien d'accès rapide"], "rgaa": "lien d'évitement accès rapide" },
+  { "termes": ["reflow"], "rgaa": "défilement vertical horizontal" },
+  { "termes": ["aria-live", "live region", "role status", "role alert"], "rgaa": "message de statut" },
+  { "termes": ["lecteur d'écran", "screen reader", "nvda", "jaws", "voiceover", "talkback"], "rgaa": "compatible technologies d'assistance" },
+  { "termes": ["sr-only", "visually hidden", "display none", "aria-hidden"], "rgaa": "contenus cachés ignorés" },
+  { "termes": ["texte caché", "contenu masqué"], "rgaa": "contenus cachés ignorés" },
+  { "termes": ["pdf", "docx", "odt", "xlsx", "pptx"], "rgaa": "document bureautique téléchargement" },
+  { "termes": ["alt"], "rgaa": "alternative textuelle" },
+  { "termes": ["outline"], "rgaa": "prise de focus visible" },
+  { "termes": ["tabindex"], "rgaa": "ordre de tabulation" },
+  { "termes": ["keyboard trap"], "rgaa": "piège au clavier" },
+  { "termes": ["iframe"], "rgaa": "cadre" },
+  { "termes": ["transcript"], "rgaa": "transcription textuelle" },
+  { "termes": ["contrast"], "rgaa": "contraste" }
+]

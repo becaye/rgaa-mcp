@@ -22,6 +22,7 @@ Prérequis : Node.js 22 ou plus.
 ```bash
 npm install
 npm test          # test de fumée : lance le serveur et appelle chaque outil
+npm run test:recherche   # banc d'essai de search_criteres (test/requetes.json)
 npm run inspect   # ouvre MCP Inspector pour tester les outils à la main
 ```
 
@@ -67,6 +68,8 @@ Pour les clients qui demandent une ligne de commande plutôt qu'un fichier, indi
 Les fichiers `data/criteres.json` et `data/glossaire.json` proviennent du dépôt officiel [DISIC/RGAA](https://github.com/DISIC/RGAA) (`v4.1/JSON`, dernier commit 404bbad du 6 février 2023, erratas 4.1.2 intégrés), sous [Licence Ouverte 2.0](https://github.com/DISIC/RGAA/blob/master/LICENSE.md).
 
 Pour les mettre à jour, il suffit de remplacer les deux fichiers.
+
+`data/synonymes.json` est propre au projet : c'est le lexique qui traduit le jargon d'audit ou de dev en vocabulaire RGAA pour `search_criteres`. Chaque entrée associe des `termes` (comparés en mots entiers, sans accents ni majuscules) à des mots du RGAA ajoutés à la requête. Après une modification, lance `npm run test:recherche` pour vérifier qu'aucune requête ne régresse.
 
 ## Structure
 

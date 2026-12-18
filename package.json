@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node src/server.js",
     "inspect": "npx @modelcontextprotocol/inspector node src/server.js",
-    "test": "node test/smoke.js"
+    "test": "node test/smoke.js",
+    "test:recherche": "node test/recherche.js"
   },
   "license": "MIT",
   "dependencies": {
