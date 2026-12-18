@@ -6,6 +6,8 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 
 ## [Non publié]
 
+## [0.3.0] - 2026-12-18
+
 ### Ajouté
 
 - Banc d'essai : requêtes « captcha » (1.4, 1.5) et « aria-hidden » (10.8, 1.2).
@@ -43,6 +45,7 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 - Données officielles du dépôt DISIC/RGAA (v4.1, erratas 4.1.2 intégrés).
 - Test de fumée de bout en bout (`npm test`) et script `npm run inspect`.
 
-[Non publié]: https://github.com/becaye/rgaa-mcp/compare/v0.2.0...HEAD
+[Non publié]: https://github.com/becaye/rgaa-mcp/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/becaye/rgaa-mcp/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/becaye/rgaa-mcp/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/becaye/rgaa-mcp/releases/tag/v0.1.0
