@@ -8,6 +8,9 @@ Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et le pr
 
 ### Ajouté
 
+- Mapping axe-core → RGAA (`data/mapping-axe-rgaa.json`) pour axe-core 4.14.1 : 105 règles, dont 67 reprises des tags RGAA natifs d'axe et 38 rattachements proposés (ou marqués hors RGAA), toutes à relire (`relu: false`).
+- Script `npm run mapping` : régénère le mapping depuis la version d'axe installée, conserve les entrées relues et signale les changements de tags d'axe et les nouvelles règles à classer.
+- Test `npm run test:mapping` (et en CI) : chaque test RGAA cité existe, chaque règle d'axe est classée, aucune règle fantôme.
 - Intégration continue GitHub Actions (`.github/workflows/ci.yml`) : `npm test` et `npm run test:recherche` sur chaque push vers `main` et chaque pull request, avec la version de Node de `.nvmrc`.
 
 ### Modifié

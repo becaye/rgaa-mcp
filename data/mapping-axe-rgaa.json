@@ -1,0 +1,1108 @@
+{
+  "axe": "4.14.1",
+  "rgaa": "4.1.2",
+  "regles": {
+    "accesskeys": {
+      "aide": "accesskey attribute value should be unique",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe : aucun test RGAA ne porte sur l'unicité des accesskey.",
+      "source": "proposition",
+      "relu": true
+    },
+    "area-alt": {
+      "aide": "Active <area> elements must have alternative text",
+      "tags_axe": [
+        "1.1.2"
+      ],
+      "tests": [
+        "1.1.2"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-allowed-attr": {
+      "aide": "Elements must only use supported ARIA attributes",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-allowed-role": {
+      "aide": "ARIA role should be appropriate for the element",
+      "tags_axe": [],
+      "tests": [
+        "7.1.1"
+      ],
+      "note": "Bonne pratique axe : rôle inadapté à l'élément. Rattachement au rôle du composant (7.1.1) à confirmer.",
+      "source": "proposition",
+      "relu": false
+    },
+    "aria-braille-equivalent": {
+      "aide": "aria-braille attributes must have a non-braille equivalent",
+      "tags_axe": [],
+      "tests": [
+        "7.1.1"
+      ],
+      "note": "Propriété ARIA braille sans équivalent non braille : nom ou description du composant.",
+      "source": "proposition",
+      "relu": false
+    },
+    "aria-command-name": {
+      "aide": "ARIA commands must have an accessible name",
+      "tags_axe": [
+        "11.9.1"
+      ],
+      "tests": [
+        "11.9.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-conditional-attr": {
+      "aide": "ARIA attributes must be used as specified for the element's role",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-deprecated-role": {
+      "aide": "Deprecated ARIA roles must not be used",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-dialog-name": {
+      "aide": "ARIA dialog and alertdialog nodes should have an accessible name",
+      "tags_axe": [],
+      "tests": [
+        "7.1.1"
+      ],
+      "note": "Modale sans nom accessible.",
+      "source": "proposition",
+      "relu": false
+    },
+    "aria-hidden-body": {
+      "aide": "aria-hidden=\"true\" must not be present on the document body",
+      "tags_axe": [
+        "10.8.1"
+      ],
+      "tests": [
+        "10.8.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-hidden-focus": {
+      "aide": "ARIA hidden element must not be focusable or contain focusable elements",
+      "tags_axe": [
+        "10.8.1"
+      ],
+      "tests": [
+        "10.8.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-input-field-name": {
+      "aide": "ARIA input fields must have an accessible name",
+      "tags_axe": [
+        "11.1.1"
+      ],
+      "tests": [
+        "11.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-meter-name": {
+      "aide": "ARIA meter nodes must have an accessible name",
+      "tags_axe": [
+        "11.1.1"
+      ],
+      "tests": [
+        "11.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-progressbar-name": {
+      "aide": "ARIA progressbar nodes must have an accessible name",
+      "tags_axe": [
+        "11.1.1"
+      ],
+      "tests": [
+        "11.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-prohibited-attr": {
+      "aide": "Elements must only use permitted ARIA attributes",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-required-attr": {
+      "aide": "Required ARIA attributes must be provided",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-required-children": {
+      "aide": "Certain ARIA roles must contain particular children",
+      "tags_axe": [
+        "9.3.1"
+      ],
+      "tests": [
+        "9.3.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-required-parent": {
+      "aide": "Certain ARIA roles must be contained by particular parents",
+      "tags_axe": [
+        "9.3.1"
+      ],
+      "tests": [
+        "9.3.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-roledescription": {
+      "aide": "aria-roledescription must be on elements with a semantic role",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Règle dépréciée par axe.",
+      "source": "proposition",
+      "relu": false
+    },
+    "aria-roles": {
+      "aide": "ARIA roles used must conform to valid values",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-tab-name": {
+      "aide": "ARIA tab nodes must have an accessible name",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-text": {
+      "aide": "\"role=text\" should have no focusable descendants",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe, role=\"text\" non standard.",
+      "source": "proposition",
+      "relu": false
+    },
+    "aria-toggle-field-name": {
+      "aide": "ARIA toggle fields must have an accessible name",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-tooltip-name": {
+      "aide": "ARIA tooltip nodes must have an accessible name",
+      "tags_axe": [],
+      "tests": [
+        "7.1.1"
+      ],
+      "note": "Infobulle ARIA sans nom accessible.",
+      "source": "proposition",
+      "relu": false
+    },
+    "aria-treeitem-name": {
+      "aide": "ARIA treeitem nodes should have an accessible name",
+      "tags_axe": [],
+      "tests": [
+        "7.1.1"
+      ],
+      "note": "Élément d'arborescence ARIA sans nom accessible.",
+      "source": "proposition",
+      "relu": false
+    },
+    "aria-valid-attr": {
+      "aide": "ARIA attributes must conform to valid names",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "aria-valid-attr-value": {
+      "aide": "ARIA attributes must conform to valid values",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "audio-caption": {
+      "aide": "<audio> elements must have a captions track",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Règle dépréciée par axe. Pour un média audio seul, le RGAA demande une transcription (4.1), pas des sous-titres.",
+      "source": "proposition",
+      "relu": false
+    },
+    "autocomplete-valid": {
+      "aide": "autocomplete attribute must be used correctly",
+      "tags_axe": [
+        "11.13.1"
+      ],
+      "tests": [
+        "11.13.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "avoid-inline-spacing": {
+      "aide": "Inline text spacing must be adjustable with custom stylesheets",
+      "tags_axe": [],
+      "tests": [
+        "10.12.1"
+      ],
+      "note": "Espacements fixés en style inline avec !important, non redéfinissables.",
+      "source": "proposition",
+      "relu": false
+    },
+    "blink": {
+      "aide": "<blink> elements are deprecated and must not be used",
+      "tags_axe": [
+        "13.8.1"
+      ],
+      "tests": [
+        "13.8.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "button-name": {
+      "aide": "Buttons must have discernible text",
+      "tags_axe": [
+        "11.9.1"
+      ],
+      "tests": [
+        "11.9.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "bypass": {
+      "aide": "Page must have means to bypass repeated blocks",
+      "tags_axe": [
+        "12.7.1"
+      ],
+      "tests": [
+        "12.7.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "color-contrast": {
+      "aide": "Elements must meet minimum color contrast ratio thresholds",
+      "tags_axe": [
+        "3.2.1"
+      ],
+      "tests": [
+        "3.2.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "color-contrast-enhanced": {
+      "aide": "Elements must meet enhanced color contrast ratio thresholds",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Contraste renforcé, niveau AAA (WCAG 1.4.6) : hors RGAA.",
+      "source": "proposition",
+      "relu": false
+    },
+    "css-orientation-lock": {
+      "aide": "CSS Media queries must not lock display orientation",
+      "tags_axe": [
+        "13.9.1"
+      ],
+      "tests": [
+        "13.9.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "definition-list": {
+      "aide": "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+      "tags_axe": [
+        "9.3.3"
+      ],
+      "tests": [
+        "9.3.3"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "dlitem": {
+      "aide": "<dt> and <dd> elements must be contained by a <dl>",
+      "tags_axe": [
+        "9.3.3"
+      ],
+      "tests": [
+        "9.3.3"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "document-title": {
+      "aide": "Documents must have <title> element to aid in navigation",
+      "tags_axe": [
+        "8.5.1"
+      ],
+      "tests": [
+        "8.5.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "duplicate-id": {
+      "aide": "id attribute value must be unique",
+      "tags_axe": [],
+      "tests": [
+        "8.2.1"
+      ],
+      "note": "Dépréciée par axe (WCAG 2.2 a retiré le 4.1.1), mais le RGAA 4.1.2 maintient la validité du code (8.2).",
+      "source": "proposition",
+      "relu": false
+    },
+    "duplicate-id-active": {
+      "aide": "IDs of active elements must be unique",
+      "tags_axe": [],
+      "tests": [
+        "8.2.1"
+      ],
+      "note": "Dépréciée par axe (WCAG 2.2 a retiré le 4.1.1), mais le RGAA 4.1.2 maintient la validité du code (8.2).",
+      "source": "proposition",
+      "relu": false
+    },
+    "duplicate-id-aria": {
+      "aide": "IDs used in ARIA and labels must be unique",
+      "tags_axe": [
+        "8.2.1"
+      ],
+      "tests": [
+        "8.2.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "empty-heading": {
+      "aide": "Headings should not be empty",
+      "tags_axe": [],
+      "tests": [
+        "9.1.2"
+      ],
+      "note": "Titre vide : contenu du titre non pertinent.",
+      "source": "proposition",
+      "relu": false
+    },
+    "empty-table-header": {
+      "aide": "Table header text should not be empty",
+      "tags_axe": [],
+      "tests": [
+        "5.6.1",
+        "5.6.2"
+      ],
+      "note": "En-tête de tableau vide. Rattachement à confirmer selon le rôle réel de la cellule.",
+      "source": "proposition",
+      "relu": false
+    },
+    "focus-order-semantics": {
+      "aide": "Elements in the focus order should have an appropriate role",
+      "tags_axe": [
+        "12.8.1"
+      ],
+      "tests": [
+        "12.8.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "form-field-multiple-labels": {
+      "aide": "Form field must not have multiple label elements",
+      "tags_axe": [
+        "11.2.1"
+      ],
+      "tests": [
+        "11.2.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "frame-focusable-content": {
+      "aide": "Frames with focusable content must not have tabindex=-1",
+      "tags_axe": [
+        "7.3.2"
+      ],
+      "tests": [
+        "7.3.2"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "frame-tested": {
+      "aide": "Frames should be tested with axe-core",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Règle technique d'axe : cadre non analysé.",
+      "source": "proposition",
+      "relu": false
+    },
+    "frame-title": {
+      "aide": "Frames must have an accessible name",
+      "tags_axe": [
+        "2.1.1"
+      ],
+      "tests": [
+        "2.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "frame-title-unique": {
+      "aide": "Frames must have a unique title attribute",
+      "tags_axe": [
+        "2.2.1"
+      ],
+      "tests": [
+        "2.2.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "heading-order": {
+      "aide": "Heading levels should only increase by one",
+      "tags_axe": [],
+      "tests": [
+        "9.1.1"
+      ],
+      "note": "Saut de niveau de titre : hiérarchie à évaluer. Un saut n'est pas forcément une non-conformité.",
+      "statut": "a_valider",
+      "source": "proposition",
+      "relu": false
+    },
+    "hidden-content": {
+      "aide": "Hidden content on the page should be analyzed",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Règle technique d'axe : contenu caché non analysé.",
+      "source": "proposition",
+      "relu": false
+    },
+    "html-has-lang": {
+      "aide": "<html> element must have a lang attribute",
+      "tags_axe": [
+        "8.3.1"
+      ],
+      "tests": [
+        "8.3.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "html-lang-valid": {
+      "aide": "<html> element must have a valid value for the lang attribute",
+      "tags_axe": [
+        "8.4.1"
+      ],
+      "tests": [
+        "8.4.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "html-xml-lang-mismatch": {
+      "aide": "HTML elements with lang and xml:lang must have the same base language",
+      "tags_axe": [
+        "8.3.1"
+      ],
+      "tests": [
+        "8.3.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "identical-links-same-purpose": {
+      "aide": "Links with the same name must have a similar purpose",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Niveau AAA (WCAG 2.4.9) : hors RGAA.",
+      "source": "proposition",
+      "relu": false
+    },
+    "image-alt": {
+      "aide": "Images must have alternative text",
+      "tags_axe": [
+        "1.1.1"
+      ],
+      "tests": [
+        "1.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "image-redundant-alt": {
+      "aide": "Alternative text of images should not be repeated as text",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe. À examiner : l'image est peut-être décorative (1.2.1) ou son alternative non pertinente (1.3.1).",
+      "source": "proposition",
+      "relu": false
+    },
+    "input-button-name": {
+      "aide": "Input buttons must have discernible text",
+      "tags_axe": [
+        "11.9.1"
+      ],
+      "tests": [
+        "11.9.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "input-image-alt": {
+      "aide": "Image buttons must have alternative text",
+      "tags_axe": [
+        "1.1.3"
+      ],
+      "tests": [
+        "1.1.3"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "label": {
+      "aide": "Form elements must have labels",
+      "tags_axe": [
+        "11.1.1"
+      ],
+      "tests": [
+        "11.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "label-content-name-mismatch": {
+      "aide": "Elements must have their visible text as part of their accessible name",
+      "tags_axe": [
+        "6.1.5"
+      ],
+      "tests": [
+        "6.1.5"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "label-title-only": {
+      "aide": "Form elements should have a visible label",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Le RGAA accepte l'attribut title comme étiquette (11.1.1) ; l'étiquette visible relève de 11.1.3.",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-banner-is-top-level": {
+      "aide": "Banner landmark should not be contained in another landmark",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe sur l'imbrication des landmarks.",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-complementary-is-top-level": {
+      "aide": "Aside should not be contained in another landmark",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Règle dépréciée par axe.",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-contentinfo-is-top-level": {
+      "aide": "Contentinfo landmark should not be contained in another landmark",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe sur l'imbrication des landmarks.",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-main-is-top-level": {
+      "aide": "Main landmark should not be contained in another landmark",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe sur l'imbrication des landmarks.",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-no-duplicate-banner": {
+      "aide": "Document should not have more than one banner landmark",
+      "tags_axe": [],
+      "tests": [
+        "9.2.1"
+      ],
+      "note": "Plusieurs zones d'en-tête : structure du document à vérifier.",
+      "statut": "a_valider",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-no-duplicate-contentinfo": {
+      "aide": "Document should not have more than one contentinfo landmark",
+      "tags_axe": [],
+      "tests": [
+        "9.2.1"
+      ],
+      "note": "Plusieurs pieds de page : structure du document à vérifier.",
+      "statut": "a_valider",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-no-duplicate-main": {
+      "aide": "Document should not have more than one main landmark",
+      "tags_axe": [],
+      "tests": [
+        "9.2.1"
+      ],
+      "note": "9.2.1 exige une balise <main> visible unique.",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-one-main": {
+      "aide": "Document should have one main landmark",
+      "tags_axe": [],
+      "tests": [
+        "9.2.1"
+      ],
+      "note": "9.2.1 exige que le contenu principal soit structuré via <main>.",
+      "source": "proposition",
+      "relu": false
+    },
+    "landmark-unique": {
+      "aide": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe : landmarks de même rôle sans nom distinct.",
+      "source": "proposition",
+      "relu": false
+    },
+    "link-in-text-block": {
+      "aide": "Links must be distinguishable without relying on color",
+      "tags_axe": [
+        "10.6.1"
+      ],
+      "tests": [
+        "10.6.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "link-name": {
+      "aide": "Links must have discernible text",
+      "tags_axe": [
+        "6.2.1"
+      ],
+      "tests": [
+        "6.2.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "list": {
+      "aide": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "tags_axe": [
+        "9.3.1"
+      ],
+      "tests": [
+        "9.3.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "listitem": {
+      "aide": "<li> elements must be contained in a <ul> or <ol>",
+      "tags_axe": [
+        "9.3.1"
+      ],
+      "tests": [
+        "9.3.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "marquee": {
+      "aide": "<marquee> elements are deprecated and must not be used",
+      "tags_axe": [
+        "13.8.1"
+      ],
+      "tests": [
+        "13.8.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "meta-refresh": {
+      "aide": "Delayed refresh under 20 hours must not be used",
+      "tags_axe": [
+        "13.1.2"
+      ],
+      "tests": [
+        "13.1.2"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "meta-refresh-no-exceptions": {
+      "aide": "Delayed refresh must not be used",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Niveau AAA (WCAG 2.2.4, 3.2.5) : hors RGAA. Le cas A est couvert par meta-refresh (13.1.2).",
+      "source": "proposition",
+      "relu": false
+    },
+    "meta-viewport": {
+      "aide": "Zooming and scaling must not be disabled",
+      "tags_axe": [
+        "10.4.2"
+      ],
+      "tests": [
+        "10.4.2"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "meta-viewport-large": {
+      "aide": "Users should be able to zoom and scale the text up to 500%",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe (zoom à 500 %). Le cas AA est couvert par meta-viewport (10.4.2).",
+      "source": "proposition",
+      "relu": false
+    },
+    "nested-interactive": {
+      "aide": "Interactive controls must not be nested",
+      "tags_axe": [
+        "7.1.1"
+      ],
+      "tests": [
+        "7.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "no-autoplay-audio": {
+      "aide": "<video> or <audio> elements must not play automatically",
+      "tags_axe": [
+        "4.10.1"
+      ],
+      "tests": [
+        "4.10.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "object-alt": {
+      "aide": "<object> elements must have alternative text",
+      "tags_axe": [
+        "1.1.6"
+      ],
+      "tests": [
+        "1.1.6"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "p-as-heading": {
+      "aide": "Styled <p> elements must not be used as headings",
+      "tags_axe": [
+        "9.1.3"
+      ],
+      "tests": [
+        "9.1.3"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "page-has-heading-one": {
+      "aide": "Page should contain a level-one heading",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Le RGAA n'exige pas de titre de niveau 1. La hiérarchie relève de 9.1.1.",
+      "source": "proposition",
+      "relu": false
+    },
+    "presentation-role-conflict": {
+      "aide": "Elements marked as presentational should be consistently ignored",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Bonne pratique axe : élément présentationnel focalisable ou porteur d'attributs ARIA globaux.",
+      "source": "proposition",
+      "relu": false
+    },
+    "region": {
+      "aide": "All page content should be contained by landmarks",
+      "tags_axe": [
+        "9.2.1"
+      ],
+      "tests": [
+        "9.2.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "role-img-alt": {
+      "aide": "[role=\"img\"] and [role=\"image\"] elements must have alternative text",
+      "tags_axe": [
+        "1.1.1"
+      ],
+      "tests": [
+        "1.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "scope-attr-valid": {
+      "aide": "scope attribute should be used correctly",
+      "tags_axe": [],
+      "tests": [
+        "5.7.2"
+      ],
+      "note": "Attribut scope mal utilisé sur un en-tête.",
+      "source": "proposition",
+      "relu": false
+    },
+    "scrollable-region-focusable": {
+      "aide": "Scrollable region must have keyboard access",
+      "tags_axe": [
+        "7.3.2"
+      ],
+      "tests": [
+        "7.3.2"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "select-name": {
+      "aide": "Select element must have an accessible name",
+      "tags_axe": [
+        "11.1.1"
+      ],
+      "tests": [
+        "11.1.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "server-side-image-map": {
+      "aide": "Server-side image maps must not be used",
+      "tags_axe": [
+        "1.1.4"
+      ],
+      "tests": [
+        "1.1.4"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "skip-link": {
+      "aide": "The skip-link target should exist and be focusable",
+      "tags_axe": [
+        "12.7.1"
+      ],
+      "tests": [
+        "12.7.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "summary-name": {
+      "aide": "Summary elements must have discernible text",
+      "tags_axe": [],
+      "tests": [
+        "7.1.1"
+      ],
+      "note": "Élément <summary> sans nom accessible.",
+      "source": "proposition",
+      "relu": false
+    },
+    "svg-img-alt": {
+      "aide": "<svg> elements with an img or image role must have alternative text",
+      "tags_axe": [
+        "1.1.5"
+      ],
+      "tests": [
+        "1.1.5"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "tabindex": {
+      "aide": "Elements should not have tabindex greater than zero",
+      "tags_axe": [],
+      "tests": [
+        "12.8.1"
+      ],
+      "note": "tabindex positif : ordre de tabulation à vérifier.",
+      "statut": "a_valider",
+      "source": "proposition",
+      "relu": false
+    },
+    "table-duplicate-name": {
+      "aide": "Tables should not have the same summary and caption",
+      "tags_axe": [
+        "5.2.1"
+      ],
+      "tests": [
+        "5.2.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "table-fake-caption": {
+      "aide": "Data or header cells must not be used to give caption to a data table.",
+      "tags_axe": [
+        "5.4.1"
+      ],
+      "tests": [
+        "5.4.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "target-size": {
+      "aide": "All touch targets must be 24px large, or leave sufficient space",
+      "tags_axe": [],
+      "tests": [],
+      "hors_rgaa": true,
+      "note": "Taille des cibles (WCAG 2.2, 2.5.8) : absent du RGAA 4.1.2, fondé sur WCAG 2.1.",
+      "source": "proposition",
+      "relu": false
+    },
+    "td-has-header": {
+      "aide": "Non-empty <td> elements in larger <table> must have an associated table header",
+      "tags_axe": [
+        "5.7.4"
+      ],
+      "tests": [
+        "5.7.4"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "td-headers-attr": {
+      "aide": "Table cell headers attributes must refer to other <th> elements in the same table",
+      "tags_axe": [
+        "5.7.4"
+      ],
+      "tests": [
+        "5.7.4"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "th-has-data-cells": {
+      "aide": "Table headers in a data table must refer to data cells",
+      "tags_axe": [
+        "5.7.1"
+      ],
+      "tests": [
+        "5.7.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "valid-lang": {
+      "aide": "lang attribute must have a valid value",
+      "tags_axe": [
+        "8.8.1"
+      ],
+      "tests": [
+        "8.8.1"
+      ],
+      "source": "axe",
+      "relu": false
+    },
+    "video-caption": {
+      "aide": "<video> elements must have captions",
+      "tags_axe": [
+        "4.3.1"
+      ],
+      "tests": [
+        "4.3.1"
+      ],
+      "source": "axe",
+      "relu": false
+    }
+  }
+}
