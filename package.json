@@ -7,7 +7,9 @@
     "start": "node src/server.js",
     "inspect": "npx @modelcontextprotocol/inspector node src/server.js",
     "test": "node test/smoke.js",
-    "test:recherche": "node test/recherche.js"
+    "test:recherche": "node test/recherche.js",
+    "mapping": "node scripts/generer-mapping.js",
+    "test:mapping": "node test/mapping.js"
   },
   "license": "MIT",
   "dependencies": {
@@ -16,6 +18,7 @@
   },
   "type": "module",
   "devDependencies": {
-    "@modelcontextprotocol/client": "^2.5.0"
+    "@modelcontextprotocol/client": "^2.5.0",
+    "axe-core": "4.14.1"
   }
 }
